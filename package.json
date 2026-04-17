@@ -1,0 +1,45 @@
+{
+  "name": "simplechain-bot",
+  "version": "1.0.0",
+  "description": "SimpleChain task automation bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node index.js --setup",
+    "clear-log": "node index.js --clear-log",
+    "clear-data": "node index.js --clear-data",
+    "check-log": "node index.js --check-log",
+    "check-config": "node index.js --check-config",
+    "check-data": "node index.js --check-data"
+  },
+  "keywords": [
+    "simplechain",
+    "bot",
+    "automation",
+    "airdrop",
+    "ethers",
+    "evm"
+  ],
+  "author": "nodrops-labs",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.4",
+    "figlet": "^1.8.0",
+    "got-scraping": "^4.1.3",
+    "hpagent": "^1.2.0",
+    "inquirer": "^9.2.15",
+    "socks-proxy-agent": "^8.0.4",
+    "user-agents": "^1.1.394"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodrops-labs/simplechain-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodrops-labs/simplechain-bot/issues"
+  },
+  "homepage": "https://github.com/nodrops-labs/simplechain-bot#readme"
+}
